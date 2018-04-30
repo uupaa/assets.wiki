@@ -2,14 +2,16 @@
 # イケてる開発言語チートシート
 
 2018年版のイケてる開発言語チートシートです。
-C/C++, C#, JavaScript(js), Java, Kotlin, Rust, Go, Swift, Python の差分について説明しています
+C/C++, C#, JavaScript(js), Java, Kotlin(kt), Rust, Go, Swift, Python(py) の差分について説明しています。
+
+このエントリでは、C言語とJavaScriptについてある程度マスターしている方を読者として想定しています。
 
 
 ## code block lang id
 
 markdown のコードブロックでシンタックスハイライトを指定する際に指定する言語IDです。
 
-|         | C   | C++ | C#     | js | Java | Kotlin | Rust | Go | Swift | Python |
+|         | C   | C++ | C#     | js | Java | kt     | Rust | Go | Swift | py     |
 |---------|-----|-----|--------|----|------|--------|------|----|-------|--------|
 | lang id | c   | cpp | csharp | js | java | kotlin | rust | go | swift | python |
 
@@ -25,11 +27,11 @@ markdown のコードブロックでシンタックスハイライトを指定�
 
 ソースコードの拡張子です。
 
-|           | C   | C++  | C#  | js   | Java  | Kotlin | Rust | Go  | Swift  | Python |
-|-----------|-----|------|-----|------|-------|--------|------|-----|--------|--------|
-| extension | .c, .h | .cpp, .cxx | .cs | .js (.mjs) | .java | .kt    | .rs  | .go | .swift | .py, .py3 |
+|           | C      | C++        | C#  | js         | Java  | kt     | Rust | Go  | Swift  | Python |
+|-----------|--------|------------|-----|------------|-------|--------|------|-----|--------|--------|
+| extension | .c, .h | .cpp, .cxx | .cs | .js (.mjs) | .java | .kt    | .rs  | .go | .swift | .py    |
 
-Node.js (JavaScript ランタイムの1つ)では、下位互換性を維持するためにモジュールとして記述され import/export で読み込むファイルの拡張子を .js ではなく .mjs にする必要があります。
+- Node.js (JavaScript ランタイムの1つ)では、下位互換性を維持するためにモジュールとして記述され import/export で読み込むファイルの拡張子を .js ではなく .mjs にする必要があります。
 
 ## コメント
 
@@ -37,7 +39,7 @@ Node.js (JavaScript ランタイムの1つ)では、下位互換性を維持す�
 
 ### 一行コメント
 
-|      | C   | C++ | C# | js | Java | Kotlin | Rust | Go | Swift | Python |
+|      | C   | C++ | C# | js | Java | kt | Rust | Go | Swift | Python |
 |------|-----|-----|----|----|------|--------|------|----|-------|--------|
 | `//` | C99 | OK  | OK | OK | OK   |        |      |    |       |        |
 | `#`  |     |     |    |    |      |        |      |    |       | OK     |
@@ -47,7 +49,7 @@ Node.js (JavaScript ランタイムの1つ)では、下位互換性を維持す�
 複数行コメントは、コメントの開始を意味する記号(` /* `) から終了を意味する記号(` */ `) をコメントとして扱います。
 複数行コメントは通常ネストできませんが、ネスト可能な言語も存在します。
 
-|               | C   | C++ | C# | js | Java | Kotlin | Rust | Go | Swift | Python |
+|               | C   | C++ | C# | js | Java | kt | Rust | Go | Swift | Python |
 |---------------|-----|-----|----|----|------|--------|------|----|-------|--------|
 | `/* ... */`   | OK  | OK  | OK | OK | OK   | OK(ネスト可能) |      |    |       |        |
 | here document |     |     |    |    |      |        |      |    |       | here document |
@@ -70,7 +72,7 @@ comments
 簡素なドキュメントを生成するツールのサポートを得られる場合があります。
 いわゆる JavaDoc です。
 
-|          | C   | C++ | C# | js | Java | Kotlin | Rust | Go | Swift | Python |
+|          | C   | C++ | C# | js | Java | kt | Rust | Go | Swift | Python |
 |----------|-----|-----|----|----|------|--------|------|----|-------|--------|
 | java doc |     |     |    |    |      | [KDoc](https://dogwood008.github.io/kotlin-web-site-ja/docs/reference/kotlin-doc.html) |      |    |       |        |
 
@@ -247,7 +249,7 @@ e = "#{value}"
 文字列に対して以下の演算子を適用可能です。
 
 
-|      | C | C++ | js | Rust | Go | Python | Swift | Kotlin | C# |
+|      | C | C++ | js | Rust | Go | Python | Swift | kt | C# |
 |------|---|-----|----|------|----|--------|-------|--------|----|
 
 ### here document
